@@ -1,0 +1,4 @@
+agentscope
+mem0ai
+numpy
+pydantic
